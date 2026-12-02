@@ -60,10 +60,4 @@ for (let i = 0; i < longText.length; i++) {
     }
 }
 
-for (let i = 0; i < longText.length; i++) {
-    if (longText[i] === " " && longText[i - 1] === "t" && longText[i - 2] === "e" && longText[i - 3] === " "){
-        etWordCount++;
-    }}
-
-    console.log(`The number of words in the text is: ${wordCount + 1}`);
-    console.log(`The number of times the Latin word "et" appears in the text is: ${etWordCount}`);
+ console.log(`The number of words in the text is: ${wordCount + 1}`);
