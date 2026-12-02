@@ -1,7 +1,7 @@
 // Iteration 1: Names and Input
-const hacker1 = "anna";
+const hacker1 = "ann";
 console.log(`The driver's name is ${hacker1}`);
-const hacker2 = "anna";
+const hacker2 = "anne";
 console.log(`The navigator's name is ${hacker2}`);
 
 // Iteration 2: Conditionals
@@ -34,24 +34,55 @@ for(let i = hacker2.length - 1; i >= 0; i--){
 }
 console.log(reversedName);
 
+/*
+if (hacker1.length === hacker2.length) {
 
-if (hacker1 === hacker2) {
-    console.log("What?! You both have the same name?");
-}else{
-
-let isOrdered = false; 
-let index = 0;
-
-while(!isOrdered){
-   
-    if(hacker1.charCodeAt(index) < hacker2.charCodeAt(index)){
-        console.log("The driver's name goes first.");
-        isOrdered = true;
-    }else if(hacker1.charCodeAt(index) > hacker2.charCodeAt(index)){
-        console.log("Yo, the navigator goes first definitely.");
-        isOrdered = true;
-    } 
-    index++;
+    if(hacker1 === hacker2){
+        console.log("What?! You both have the same name?");
+    }else {
+        for (let i = 0; i < hacker1.length; i++) {
+            if (hacker1[i] < hacker2[i]) {
+                console.log("The driver's name goes first.");
+                break;
+            } else if (hacker1[i] > hacker2[i]) {
+                console.log("Yo, the navigator goes first definitely.");
+                break;
+            }else if (i === hacker1.length - 1) {
+                console.log("What?! You both have the same name?");
+            }
+    }
 
 }
+}
+
+else if (hacker1.length < hacker2.length) {
+        for (let i = 0; i < hacker1.length; i++) {
+            if (hacker1[i] < hacker2[i] || i === hacker1.length - 1) {
+                console.log("The driver's name goes first.");
+                break;
+            } else if (hacker1[i] > hacker2[i]) {
+                console.log("Yo, the navigator goes first definitely.");
+                break;
+            }else if (i === hacker1.length - 1) {
+                console.log("What?! You both have the same name?");
+            }
+    }
+}else if (hacker1.length > hacker2.length) {
+            for (let i = 0; i < hacker2.length; i++) {
+            if (hacker1[i] < hacker2[i]) {
+                console.log("The driver's name goes first.");
+                break;
+            } else if (hacker1[i] > hacker2[i] || i === hacker2.length - 1){
+                console.log("Yo, the navigator goes first definitely.");
+                break;
+            }
+    }
+}
+*/
+if (hacker1 === hacker2) {
+    console.log("What?! You both have the same name?");
+}else if (hacker1 < hacker2) {
+    console.log("The driver's name goes first.");
+}else{
+    console.log("Yo, the navigator goes first definitely.");
 }
