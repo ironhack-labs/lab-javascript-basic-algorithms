@@ -53,11 +53,10 @@ Nam vel consectetur orci. Integer pulvinar dui enim, aliquam posuere mi malesuad
 
 Etiam et placerat augue. Mauris malesuada diam non ligula rutrum, a fermentum lectus ultricies. Nam consequat risus at metus semper tempus. Vestibulum placerat pellentesque velit luctus mattis. Praesent faucibus sapien ut turpis bibendum, vel vehicula quam commodo. Donec facilisis maximus erat, sed auctor eros tristique vel. Sed congue ipsum nibh, et congue magna scelerisque eget. Aliquam convallis elit risus, ut semper lorem varius at. Aenean pulvinar tincidunt mi, et aliquet purus euismod et. Phasellus pellentesque felis et orci consectetur, non gravida libero sollicitudin. Nullam eu bibendum tellus. Aliquam pretium risus vel enim euismod, ac porttitor leo interdum. `;
 let wordCount = 0;
-let etWordCount = 0;
+
 for (let i = 0; i < longText.length; i++) {
     if (longText[i] === " " ){ 
         wordCount++;
     }
 }
-
  console.log(`The number of words in the text is: ${wordCount + 1}`);
