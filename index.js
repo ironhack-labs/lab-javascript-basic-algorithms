@@ -21,3 +21,15 @@ if (hacker1.length !== hacker2.length) {
 
 
 // Iteration 3: Loops
+let nameWithSpaces = "";
+for(let i = 0; i< hacker1.length; i++){
+    nameWithSpaces += hacker1[i].toUpperCase() + " ";
+}
+// .trim() removes empty spaces from beging and end of the string
+console.log(nameWithSpaces.trim());
+
+let reversedName = "";
+for(let i = hacker2.length - 1; i >= 0; i--){
+    reversedName += hacker2[i];
+}
+console.log(reversedName);
